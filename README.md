@@ -1,1 +1,1 @@
-# APB-interfaced-SPI-Protocol---Mini-Project
+# Design and Verification of APB Interfaced SPI Master Core
